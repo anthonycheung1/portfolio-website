@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Anthony Cheung's frontend portfolio: accessible, responsive web apps, React projects, and transferable strengths from mathematics education.">
+    <title>Anthony Cheung — Frontend Developer</title>
+
+    <!-- Open Graph metadata for link previews -->
+    <meta property="og:title" content="Anthony Cheung — Frontend Developer Portfolio">
+    <meta property="og:description" content="Responsive, accessible frontend projects built with HTML, CSS, JavaScript, and React.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://anthonycheung1.github.io/portfolio-website/">
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header>
+      <nav aria-label="Main navigation">
+        <button id="menu-button" aria-controls="nav-menu" aria-expanded="false" type="button">Menu</button>
+        <ul id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-button" aria-pressed="false" type="button">☾ Dark Mode</button>
+    </header>
+
+    <main id="main-content">
+      <section id="home" class="hero">
+        <p class="eyebrow">Open to Junior Frontend Roles</p>
+        <h1>Hi, I'm Anthony Cheung.</h1>
+        <p class="lead">Frontend developer & mathematics educator building accessible, responsive web interfaces.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="button button-primary">View Projects</a>
+          <a href="#contact" class="button button-secondary">Get in Touch</a>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About Me</h2>
+        <p>I am a mathematics educator transitioning into frontend web development, focused on semantic HTML, modern CSS, JavaScript, and React. Years of teaching taught me how to break ambiguous problems into clear steps, document decisions for others, and debug systematically—habits that translate directly to engineering teams.</p>
+      </section>
+
+      <section id="skills">
+        <h2>Skills & Tooling</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Core Frontend</h3>
+            <ul>
+              <li>Semantic HTML5</li>
+              <li>CSS3 (Grid, Flexbox, Custom Properties)</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Quality & Workflow</h3>
+            <ul>
+              <li>Responsive Design</li>
+              <li>WCAG / Keyboard Accessibility</li>
+              <li>Git & GitHub</li>
+              <li>Browser DevTools</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>Responsive, accessible static portfolio with theme persistence, keyboard-friendly navigation, and zero build dependencies.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://anthonycheung1.github.io/portfolio-website" target="_blank" rel="noopener noreferrer">Live demo</a>
+              <a href="https://github.com/anthonycheung1/portfolio-website" target="_blank" rel="noopener noreferrer">Source code</a>
+            </div>
+          </article>
+          <article class="project-card project-card--in-progress">
+            <span class="project-status">Planned</span>
+            <h3>Task Manager</h3>
+            <p>A vanilla JavaScript Task Manager dashboard with CRUD workflows, live search and filtering, <code>localStorage</code> persistence, WCAG AA contrast and <code>aria-live</code> accessibility, and responsive layout design.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+          <article class="project-card project-card--planned">
+            <span class="project-status">Planned</span>
+            <h3>React Project #1</h3>
+            <p>Component-driven web app focusing on client state, API loading/error states, and accessible form controls.
+            </p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>React</li>
+              <li>JavaScript</li>
+              <li>CSS</li>
+            </ul>
+            <p class="project-note">Scope and repository links coming soon.</p>
+          </article>
+          <article class="project-card project-card--planned">
+            <span class="project-status">Planned</span>
+            <h3>React Project #2</h3>
+            <p>Multi-view application practicing routing, filtering, and responsive data presentation.</p>
+            <ul class="tech-list" aria-label="Technologies used">
+              <li>React</li>
+              <li>JavaScript</li>
+              <li>CSS</li>
+            </ul>
+            <p class="project-note">Scope and repository links coming soon.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>I'm actively looking for junior frontend developer roles and happy to chat about projects.</p>
+        <div class="contact-actions">
+          <a href="mailto:tonycheung75@gmail.com" class="button button-primary">Email Anthony</a>
+          <button id="copy-email-button" type="button" data-email="tonycheung75@gmail.com" class="button button-secondary">Copy email address</button>
+          <a href="https://github.com/anthonycheung1" target="_blank" rel="noopener noreferrer" class="button button-secondary">GitHub Profile</a>
+        </div>
+        <p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Anthony Cheung. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+
+</html>
