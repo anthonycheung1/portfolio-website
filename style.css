@@ -399,34 +399,43 @@ footer p {
 /* Mobile navigation & header */
 @media (max-width: 768px) {
   header {
-    padding: 12px 16px;               /* tighter horizontal gutter */
-    grid-template-columns: auto 1fr auto;
-  }
-
-  #menu-button {
-    display: inline-flex;               /* re-enable on small screens */
-    grid-column: 1;
+    grid-template-columns: 1fr auto;
+    padding: 14px 20px;
   }
 
   nav {
-    display: none;                      /* hidden until toggled open */
-    grid-column: 1 / -1;                /* span all tracks on its own row */
+    grid-column: 1;
   }
 
-  /* Match the attribute or class your JS toggles */
-  nav.is-open {
-    display: block;
+  #menu-button {
+    display: inline-flex;
+  }
+
+  #theme-button {
+    grid-column: 2;
   }
 
   nav ul {
-    flex-direction: column;             /* stack links vertically */
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    flex-direction: column;
     align-items: stretch;
-    gap: 12px;                          /* comfortable tap spacing */
+    gap: 0;
+    padding: 8px 20px 16px;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+  }
+
+  nav ul.is-open {
+    display: flex;
   }
 
   nav a {
     display: block;
-    padding: 8px 0;
+    padding: 10px 0;
   }
 }
 
