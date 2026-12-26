@@ -87,3 +87,38 @@ if (themeButton) {
     }
   });
 }
+
+// Copy email feature and button
+// Visible on screen
+const copyEmailButton = document.getElementById("copy-email-button");
+// Visually hidden (.sr-only)
+const copyEmailStatus = document.getElementById("copy-email-status");
+
+if (copyEmailButton) {
+  copyEmailButton.addEventListener("click", async () => {
+    const email = copyEmailButton.dataset.email;
+    if (!email) return;
+
+    try {
+      await navigator.clipboard.writeText(email);
+      // Visible on screen
+      copyEmailButton.textContent = "Copied!";
+      // Visually hidden (.sr-only)
+      if (copyEmailStatus) {
+        copyEmailStatus.textContent = "Email address copied to clipboard.";
+      }
+    }
+    catch {
+      // Visible on screen
+      copyEmailButton.textContent = "Failed to copy!";
+      // Visually hidden (.sr-only)
+      if (copyEmailStatus) {
+        copyEmailStatus.textContent = "Clipboard unavailable; use the Email Anthony link.";
+      }
+    }
+
+    window.setTimeout(() => {
+      copyEmailButton.textContent = "Copy email address";
+    }, 2000);
+  });
+}
